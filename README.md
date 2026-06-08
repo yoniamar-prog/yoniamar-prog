@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Yoni 👋
 
-<!--
-**yoniamar-prog/yoniamar-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer with a strong interest in Cloud Infrastructure, Artificial Intelligence, and High-Performance Computing.
 
-Here are some ideas to get you started:
+## 🚀 Professional Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Cloud Computing
+- Artificial Intelligence
+- Distributed Systems
+- Infrastructure Automation
+- GPU Accelerated Workloads
+
+## 🛠 Technical Skills
+
+- Python
+- JavaScript
+- Linux
+- Docker
+- Git
+
+## 📚 Currently Learning
+
+- AMD ROCm
+- AI Model Optimization
+- Cloud-Native Architectures
+- Large Scale Computing
+
+## 🔬 Areas of Exploration
+
+- Machine Learning Workflows
+- Open Source Development
+- Infrastructure as Code
+- Performance Benchmarking
+
+## 🎯 Objective
+
+Build reliable software systems, gain hands-on experience with accelerated computing platforms, and contribute to practical open-source solutions.
